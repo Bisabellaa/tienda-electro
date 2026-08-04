@@ -1,0 +1,24 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #26263f;
+  color: #e8e8ec;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+#carrusel,
+#categorias,
+#footer {
+  scroll-margin-top: 80px;
+}
